@@ -7,6 +7,8 @@ name = "inputguardian"
 version = "2.0.0"
 description = "Ask for validated user input in one clean line of code."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Adill Al-Ashgar" }]
 keywords = ["input", "validation", "prompt", "cli", "terminal"]

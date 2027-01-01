@@ -119,3 +119,7 @@ uv run pyright
 ```
 
 Try the demo with `uv run examples/demo.py`.
+
+## Licence
+
+[MIT](LICENSE)
