@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inputguardian"
+version = "2.0.0"
+description = "Ask for validated user input in one clean line of code."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Adill Al-Ashgar" }]
+keywords = ["input", "validation", "prompt", "cli", "terminal"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Adillwma/InputGuardian"
+
+[dependency-groups]
+dev = ["hypothesis", "pyright", "pytest", "ruff"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.pyright]
+include = ["src", "tests", "examples"]
+typeCheckingMode = "strict"
